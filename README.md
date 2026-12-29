@@ -14,7 +14,7 @@ New versions download in the background and install the next time you open the a
 Version 1.0.0 can't do this yet. If you have it, download the new version above and install it once.
 
 ## Good to know
-- While a song plays, your Discord profile can show it. Turn it off with "Show song on Discord" in the tray menu.
+- While a song plays, your Discord profile can show it, with links to the song and to the artist's tracker. Trackers you added yourself are never linked. Turn it off with "Show song on Discord" in the tray menu.
 - Closing the window while a song plays keeps the music going. The app sits next to the clock, and clicking its icon brings it back.
 - Songs you've played are saved on your PC so they start faster next time. They take up to 1 GB, and the oldest are removed first.
 - Playlists you made in a browser don't move over by themselves. Log in, or use the move code in the settings.
